@@ -112,3 +112,21 @@ You can change the 30% / 75% levels and the pump timing in `config.h`.
 
 ## Future scope
 Solar power with deep sleep, phone alerts and remote pump control (Home Assistant / MQTT), a tank water-level sensor, and multiple pots with multiple sensors.
+
+
+## Project Photos
+
+<img src="Project Images/Project Image.jpeg" width="500" alt="Finished Smart Soil Monitoring system">
+
+## Circuit Diagram
+
+<img src="Project Images/Circuit_Diagram.svg" width="700" alt="ESP32 circuit diagram">
+
+## Block Diagram
+
+<img src="Project Images/Block diagram.png" width="700" alt="ESP32 circuit diagram">
+
+## Live ThingSpeak Dashboard
+
+<img src="Project Images/Thingspeak .png" width="350" alt="Soil moisture chart">
+
